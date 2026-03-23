@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TheArtApp</string>
+    <string name="placeholder_result">Result of get photos from web!</string>
+    <string name="error">Error</string>
+    <string name="loading">Loading</string>
+    <string name="theartphotoapp">TheArtPhotoApp</string>
+    <string name="problema_con_conexi_n">Problema con conexiòn</string>
+</resources>
